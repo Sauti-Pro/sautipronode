@@ -1,0 +1,11 @@
+{
+  "name": "sautipro",
+  "version": "1.0.0",
+  "description": "Node.js client for the Sauti Pro API: SMS, WhatsApp, one-time codes, scheduling and account balance.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["sms", "whatsapp", "otp", "kenya", "sautipro"],
+  "license": "MIT"
+}
